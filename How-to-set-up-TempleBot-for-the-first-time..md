@@ -26,4 +26,16 @@ Go here: https://discordapp.com/developers/applications
 
 And click on new app
 
-![](http://imgur.com/FwvIMFo)
+![App button](http://i.imgur.com/FwvIMFo.png)
+
+Name it, add an image if wanted.
+
+![Name it](http://i.imgur.com/2Vn08eW.jpg)
+
+Convert it to a bot user
+
+![convert](http://i.imgur.com/XdDdA4W.png)
+
+Grab the app bot user token (seen in green here), save this in a notepad for later.
+
+![bottoken](http://i.imgur.com/39l1Trq.png)
