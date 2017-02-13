@@ -66,3 +66,16 @@ Make a perma invite for your bot to join your discord
 You will want to make note of everything past discord.gg/ (so ex: https://discord.gg/abc123, you will want abc123)
 
 ![permalink](http://i.imgur.com/Zeixq3o.png)
+
+Download simcraft, and place the executable somewhere easy to remember 
+Download here: http://www.simulationcraft.org/download.html
+
+Step 8
+Edit the config.json file
+Grey is the path to simcraft (where you put it on your system). This will also be where the results are stored.
+Blue is the API key from blizzard (as noted above, you should have saved it).
+Green is the discord token for the bot (also as noted above, should have been saved off).
+Yellow is the server you wish to add the bot to. If it's multiple servers, it will look like ["abc123","def456"]. Just one server should be ["abc123"]
+
+Step 9
+Time to run it! In the command line, go to where code for TempleBot is located and type python3 botrun.py 
