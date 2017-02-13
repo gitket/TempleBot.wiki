@@ -45,3 +45,24 @@ https://discordapp.com/oauth2/authorize?client_id=YELLOWBLOCKFROMABOVEGOESHERE&s
 
 The following screen will show up. Select the server you wish to add the bot to, and click authorize.
 ![server selection](http://i.imgur.com/BYpDx8H.png)
+
+Step 5
+Register for a blizzard API account
+
+![register](http://i.imgur.com/cx2bkBs.png)
+
+Register an application.
+I named the app my bot name, and the website was the discord page that it operates on.
+I left the register callback empty
+
+Make note of the key, if you forgot to copy it when it came up on the screen it can be accessed at https://dev.battle.net/apps/mykeys
+
+Make sure to copy it off (what is where the blue is), in the same notepad (different line) as the discord yellow line.
+
+![apikey](http://i.imgur.com/Rj1YaT3.jpg)
+
+Step 6
+Make a perma invite for your bot to join your discord
+You will want to make note of everything past discord.gg/ (so ex: https://discord.gg/abc123, you will want abc123)
+
+![permalink](http://i.imgur.com/Zeixq3o.png)
