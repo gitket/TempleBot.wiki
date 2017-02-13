@@ -39,3 +39,9 @@ Convert it to a bot user
 Grab the app bot user token (seen in green here), save this in a notepad for later.
 
 ![bottoken](http://i.imgur.com/39l1Trq.png)
+
+Add the bot to your server (you will need admin to any server you are trying to add a bot to). Make sure to copy the yellow block from the above screenshot to the below URL where YELLOWBLOCKFROMABOVEGOESHER is.
+https://discordapp.com/oauth2/authorize?client_id=YELLOWBLOCKFROMABOVEGOESHERE&scope=bot&permissions=0 
+
+The following screen will show up. Select the server you wish to add the bot to, and click authorize.
+![server selection](http://i.imgur.com/BYpDx8H.png)
