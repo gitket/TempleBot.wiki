@@ -34,7 +34,7 @@ Name it, add an image if wanted.
 
 Convert it to a bot user
 
-![convert](http://i.imgur.com/XdDdA4W.png)
+![convert](http://i.imgur.com/hJSU0UY.png)
 
 Grab the app bot user token (seen in green here), save this in a notepad for later.
 
